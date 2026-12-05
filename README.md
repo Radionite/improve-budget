@@ -26,6 +26,16 @@ firestore.rules            beveiliging van de database
 tools/make_fixture.py      maakt het nagemaakte test-afschrift (verzonnen gegevens)
 ```
 
+## Gebruiken als app
+
+Open <https://gezinsbank.web.app> en installeer de site als app:
+
+- **Windows / Mac (Chrome of Edge):** klik rechts in de adresbalk op het installeer-icoon, of menu ⋮ → *Gezinsbank installeren*.
+- **iPhone (Safari):** Deel → *Zet op beginscherm*.
+- **Android (Chrome):** menu ⋮ → *App installeren*.
+
+Iedereen maakt een eigen account. Een nieuw huishouden is alleen zichtbaar voor de leden ervan.
+
 ## 1. Firebase instellen (eenmalig, gratis)
 
 1. Ga naar <https://console.firebase.google.com> en maak een project aan. Het blijft op **Spark**.
